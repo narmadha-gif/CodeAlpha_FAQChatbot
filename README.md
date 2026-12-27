@@ -18,4 +18,4 @@ python -m streamlit run app.py
 Note: the FAQ answers are sample data for demonstration.
 
 ## Output
-![App screenshot](output2 (2))
+![App screenshot](output.png)
